@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Dependencies & Builds
+node_modules/
+dist/
+build/
+.next/
+.venv/
+__pycache__/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
